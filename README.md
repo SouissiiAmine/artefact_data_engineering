@@ -12,7 +12,7 @@ Le sujet d'origine est dans [docs/SUJET.md](docs/SUJET.md).
 environ 6 Go de disque, ports 8080, 8501, 9000 et 9001 libres. Rien d'autre à installer.
 
 ```bash
-git clone <ce-repo> && cd <ce-repo>
+git clone https://github.com/SouissiiAmine/artefact_data_engineering.git && cd artefact_data_engineering
 docker compose up -d --build
 ```
 

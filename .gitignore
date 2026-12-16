@@ -1,0 +1,10 @@
+# Local raw snapshot and logs (re-creatable with scripts/download_taxi_trips.py)
+data/*
+!data/.gitkeep
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+.venv/
+PLAN.md

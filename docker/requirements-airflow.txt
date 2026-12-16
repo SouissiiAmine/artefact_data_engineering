@@ -1,0 +1,8 @@
+# Spark 3.5 + Delta 3.2 + hadoop-aws 3.3.4 is a known-compatible matrix (see docker/airflow.Dockerfile for the jars).
+apache-airflow-providers-apache-spark==5.5.1
+pyspark==3.5.6
+delta-spark==3.2.1
+boto3
+# Dev tools, so that `make test` and `make lint` run inside the same image.
+pytest==8.3.4
+ruff==0.8.4
